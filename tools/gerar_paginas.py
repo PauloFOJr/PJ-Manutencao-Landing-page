@@ -33,8 +33,8 @@ SERVICOS = {
   ["Troque os flexíveis de água a cada 5 anos.", "Troque o mecanismo da caixa acoplada a cada 5 anos.", "Chuveiro esquentando pouco pode ser sinal de resistência no fim."],
   [("Meu vaso fica correndo água. Vocês resolvem?", "Sim. Na maioria dos casos o problema está no mecanismo da caixa acoplada. Mande um vídeo pelo WhatsApp para o orçamento."),
    ("O que faço enquanto o vazamento não é consertado?", "Feche o registro do ponto ou o geral e evite deixar água perto de tomadas e aparelhos.")]),
- "reparos-e-montagem": ("Reparos e montagem", "Reparos e Montagem em Cachoeirinha e Porto Alegre | Paulo Jr",
-  "Pequenos reparos e montagem em Cachoeirinha, Porto Alegre e região",
+ "reparos": ("Reparos", "Pequenos Reparos em Cachoeirinha e Porto Alegre | Paulo Jr",
+  "Pequenos reparos em Cachoeirinha, Porto Alegre e região",
   "Fixação de espelhos, vedação de janelas, calhas e pequenos consertos em Cachoeirinha, Porto Alegre e região. Orçamento grátis.",
   "Diversos",
   "Aquela lista de pequenas pendências que vai acumulando: junte tudo em uma mensagem e receba um orçamento só.",
@@ -51,23 +51,40 @@ SERVICOS = {
   ["Pintar por cima da umidade não resolve: primeiro é preciso achar de onde vem a água.", "Mancha que aumenta depois da chuva pede revisão de calha, telhado ou vedação."],
   [("Como é feito o orçamento de pintura?", "Mande fotos das paredes e as medidas aproximadas do ambiente pelo WhatsApp."),
    ("Resolve parede com mofo?", "Depende da origem da umidade. Ela é avaliada antes, para o mofo não voltar por cima da tinta nova.")]),
+ "pequenas-reformas": ("Pequenas reformas", "Pequenas Reformas em Cachoeirinha e Porto Alegre | Paulo Jr",
+  "Pequenas reformas em Cachoeirinha, Porto Alegre e região",
+  "Pequenas reformas em casas, apartamentos e comércios de Cachoeirinha, Porto Alegre e região: piso, pintura, elétrica e hidráulica com o mesmo profissional.",
+  "Reforma",
+  "Reforma de banheiro, cozinha ou sala sem precisar chamar uma pessoa para cada etapa: piso, pintura, elétrica e hidráulica com o mesmo profissional.",
+  ["Reformas de pequeno porte", "Piso e cerâmica", "Pintura", "Ajustes de elétrica e hidráulica"],
+  ["Antes de trocar o piso ou pintar, resolva vazamentos e infiltrações.", "Defina pontos de tomada e de água antes do acabamento."],
+  [("O que informar para o orçamento da reforma?", "Mande fotos do ambiente, as medidas aproximadas e a lista do que quer mudar."),
+   ("Fazem reforma grande?", "O foco são pequenas reformas. Conte o que precisa para confirmar se o serviço se encaixa.")]),
+ "piso": ("Piso", "Colocação de Piso em Cachoeirinha e Porto Alegre | Paulo Jr",
+  "Colocação de piso em Cachoeirinha, Porto Alegre e região",
+  "Colocação de piso e cerâmica em Cachoeirinha, Porto Alegre e região metropolitana. Casas, apartamentos e comércios. Orçamento grátis.",
+  "Cerâmica",
+  "Colocação de piso e cerâmica em casas, apartamentos e comércios, sozinha ou como parte de uma pequena reforma.",
+  ["Colocação de piso", "Cerâmica e azulejo", "Troca de peças"],
+  ["Peça solta ou com som oco pede revisão antes que quebre.", "Guarde algumas peças de sobra para consertos futuros."],
+  [("Como é feito o orçamento de piso?", "Mande as medidas do ambiente, fotos do piso atual e diga se o material já foi comprado.")]),
+ "montagem-de-moveis": ("Montagem de móveis", "Montador de Móveis em Cachoeirinha e Porto Alegre | Paulo Jr",
+  "Montagem de móveis em Cachoeirinha, Porto Alegre e região",
+  "Montador de móveis em Cachoeirinha, Porto Alegre e região metropolitana. Montagem em casas e comércios. Orçamento grátis pelo WhatsApp.",
+  "Montagem",
+  "Montagem de móveis em casas, apartamentos e comércios. Mande a foto da caixa ou o link do produto e receba o orçamento.",
+  ["Montagem de móveis novos", "Fixação na parede"],
+  ["Confira se todas as peças e ferragens vieram na caixa.", "Móveis altos ficam mais seguros quando fixados na parede."],
+  [("O que mando para o orçamento?", "A foto da caixa, do manual ou o link do produto, e quantos móveis são.")]),
 }
 
 # slug: (cidade, como se diz "em", título, intro, perguntas)
+# Só há página para cidade com conteúdo próprio (avaliações de clientes de lá).
 CIDADES = {
- "cachoeirinha": ("Cachoeirinha", "Cachoeirinha é a base do Paulo Jr. Elétrica, hidráulica, reparos e pintura para casas, apartamentos, comércios e condomínios, falando direto com quem faz o serviço.",
-   [("Onde fica o atendimento?", "A base é em Cachoeirinha e o serviço é feito no seu endereço. Não há loja para visitação.")]),
- "porto-alegre": ("Porto Alegre", "Manutenção em Porto Alegre para apartamentos, casas, comércios e condomínios. Boa parte das avaliações do Paulo Jr no Google é de clientes da capital.",
+ "porto-alegre": ("Porto Alegre", "Manutenção e pequenas reformas em Porto Alegre para apartamentos, casas, comércios e condomínios. Boa parte das avaliações do Paulo Jr no Google é de clientes da capital.",
    [("Atende apartamento em condomínio?", "Sim. Vale conferir antes com o condomínio os horários permitidos para serviços e avisar na mensagem.")]),
- "canoas": ("Canoas", "Serviços de manutenção em Canoas, cidade vizinha da base em Cachoeirinha: elétrica, hidráulica, reparos e pintura para casas e comércios.",
-   [("Dá para resolver elétrica e hidráulica juntas?", "Sim. Conte os dois problemas na mesma mensagem para combinar uma única visita.")]),
- "gravatai": ("Gravataí", "Manutenção residencial, comercial e de condomínios em Gravataí, ao lado de Cachoeirinha. Também vale para a revisão preventiva, antes que o problema apareça.",
-   [("Vocês fazem manutenção preventiva?", "Sim. Dá para revisar quadro elétrico, flexíveis, caixa acoplada e vedações em uma mesma visita.")]),
- "esteio": ("Esteio", "Atendimento de manutenção em Esteio. O orçamento começa pelo WhatsApp: uma foto ou um vídeo do problema já ajuda a passar o valor.",
-   [("Preciso de uma visita para saber o preço?", "Muitas vezes uma foto ou um vídeo bastam para o orçamento, que é grátis.")]),
- "sapucaia-do-sul": ("Sapucaia do Sul", "Elétrica, hidráulica, reparos e pintura em Sapucaia do Sul, para casas, comércios e condomínios, com horário combinado.",
-   [("Qual o horário de atendimento?", "De segunda a sexta, das 8h às 18h. Quando não tem outro jeito, dá para combinar sábado pela manhã.")]),
 }
+ATENDIDAS = ["Cachoeirinha", "Porto Alegre", "Canoas", "Gravataí", "Esteio", "Sapucaia do Sul"]
 
 COMUNS = [("Quanto custa?", "O serviço começa em R$ 100,00. O orçamento é grátis, e se o problema não for resolvido, você não paga nada."),
           ("Tem garantia?", "Sim, a mão de obra tem garantia.")]
@@ -86,6 +103,10 @@ def depoimentos(filtro, titulo):
 
 def links(itens, atual=""):
     return '<ul class="elos">' + "".join(f'<li><a href="/{s}/">{e(n)}</a></li>' for s, n in itens if s != atual) + "</ul>"
+
+def cidades_html():
+    com = {v[0]: s for s, v in CIDADES.items()}
+    return '<ul class="elos">' + "".join(f'<li><a href="/{com[n]}/">{n}</a></li>' if n in com else f'<li><span>{n}</span></li>' for n in ATENDIDAS) + "</ul>"
 
 lista_serv = [(s, v[0]) for s, v in SERVICOS.items()]
 lista_cid = [(s, v[0]) for s, v in CIDADES.items()]
@@ -152,17 +173,17 @@ for slug, (nome, titulo, h1, desc, filtro, intro, itens, dicas, qs) in SERVICOS.
     ul = lambda x: '<ul class="itens">' + "".join(f"<li>{e(i)}</li>" for i in x) + "</ul>"
     corpo = (f'<section class="secao secao--faixa"><h2>O que está incluído</h2>{ul(itens)}<h2>Quando ficar de olho</h2>{ul(dicas)}</section>'
              + depoimentos(filtro, "O que dizem os clientes")
-             + f'<section class="secao"><h2>Cidades atendidas</h2>{links(lista_cid)}<h2>Outros serviços</h2>{links(lista_serv, slug)}</section>')
+             + f'<section class="secao"><h2>Cidades atendidas</h2>{cidades_html()}<h2>Outros serviços</h2>{links(lista_serv, slug)}</section>')
     pagina(slug, titulo, desc, h1, intro, f"Olá, Paulo! Vi seu site e gostaria de um orçamento de {nome.lower()}.", corpo, qs,
-           {"name": nome, "serviceType": nome, "areaServed": [{"@type": "City", "name": n} for _, n in lista_cid]})
+           {"name": nome, "serviceType": nome, "areaServed": [{"@type": "City", "name": n} for n in ATENDIDAS]})
 
 for slug, (cidade, intro, qs) in CIDADES.items():
     cards = "".join(f'<li class="servico"><h3>{e(v[0])}</h3><p>{e(", ".join(v[6]))}.</p><a class="servico__link" href="/{s}/">Saiba mais sobre {e(v[0].lower())}</a></li>' for s, v in SERVICOS.items())
     corpo = (f'<section class="secao secao--faixa"><h2>Serviços em {cidade}</h2><ul class="servicos">{cards}</ul></section>'
              + depoimentos(cidade, f"Clientes de {cidade}")
-             + f'<section class="secao"><h2>Outras cidades</h2>{links(lista_cid, slug)}</section>')
+             + f'<section class="secao"><h2>Cidades atendidas</h2>{cidades_html()}</section>')
     pagina(slug, f"Eletricista, Encanador e Reparos em {cidade} | Paulo Jr",
-           f"Elétrica, hidráulica, reparos e pintura em {cidade}. Casas, comércios e condomínios. Orçamento grátis pelo WhatsApp.",
+           f"Pequenas reformas, piso, pintura, elétrica, hidráulica e móveis em {cidade}. Casas, comércios e condomínios. Orçamento grátis pelo WhatsApp.",
            f"Manutenção, elétrica e hidráulica em {cidade}", intro,
            f"Olá, Paulo! Vi seu site, sou de {cidade} e gostaria de um orçamento.", corpo, qs,
            {"name": f"Manutenção em {cidade}", "areaServed": {"@type": "City", "name": cidade}})
@@ -172,8 +193,8 @@ urls = [""] + [s + "/" for s in list(SERVICOS) + list(CIDADES)]
 open("sitemap.xml", "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + "".join(f"  <url><loc>{BASE}{u}</loc><lastmod>{hoje}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 open("llms.txt", "w", encoding="utf-8").write(
-    "# Paulo Jr Manutenção e Serviços\n\n> Elétrica, hidráulica, pequenos reparos e pintura para residências, comércios e condomínios em Cachoeirinha, Porto Alegre e região metropolitana (RS).\n\n"
+    "# Paulo Jr Manutenção e Serviços\n\n> Pequenas reformas, piso, pintura, elétrica, hidráulica, reparos e montagem de móveis para residências, comércios e condomínios em Cachoeirinha, Porto Alegre e região metropolitana (RS).\n\n"
     "- Atendimento: segunda a sexta, 8h às 18h\n- Serviço a partir de R$ 100,00; orçamento grátis\n- WhatsApp: +55 51 98940-6950\n\n## Serviços\n\n"
     + "".join(f"- [{v[0]}]({BASE}{s}/): {v[3]}\n" for s, v in SERVICOS.items())
-    + "\n## Cidades\n\n" + "".join(f"- [{n}]({BASE}{s}/)\n" for s, n in lista_cid))
+    + "\n## Cidades atendidas\n\n" + ", ".join(ATENDIDAS) + f"\n\n- [Porto Alegre]({BASE}porto-alegre/)\n")
 print("ok", len(urls), "urls;", {c: sum(c in (r.get("cargo") or r.get("detalhe", "")) for r in reviews) for _, c in lista_cid})

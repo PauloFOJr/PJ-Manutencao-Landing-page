@@ -100,3 +100,7 @@ Depois troque `.png` por `.webp` nas imagens da galeria no `index.html`.
 *Manutenção preventiva evita surpresas e gastos maiores.*
 
 Desenvolvido por [Paulo Júnior](https://paulojr.dev.br).
+
+## Páginas de serviço
+
+Edite os textos em `tools/gerar_paginas.py` e rode `python3 tools/gerar_paginas.py` na raiz. O comando recria as páginas, o `sitemap.xml` e o `llms.txt`.

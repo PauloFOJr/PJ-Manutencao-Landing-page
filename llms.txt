@@ -1,6 +1,6 @@
 # Paulo Jr Manutenção e Serviços
 
-> Elétrica, hidráulica, pequenos reparos e pintura para residências, comércios e condomínios em Cachoeirinha, Porto Alegre e região metropolitana (RS).
+> Pequenas reformas, piso, pintura, elétrica, hidráulica, reparos e montagem de móveis para residências, comércios e condomínios em Cachoeirinha, Porto Alegre e região metropolitana (RS).
 
 - Atendimento: segunda a sexta, 8h às 18h
 - Serviço a partir de R$ 100,00; orçamento grátis
@@ -10,14 +10,14 @@
 
 - [Elétrica](https://manutencao.paulojr.dev.br/eletricista/): Eletricista para tomadas, disjuntores, DR, DPS e quadro elétrico em Cachoeirinha, Porto Alegre e região. Orçamento grátis pelo WhatsApp.
 - [Hidráulica](https://manutencao.paulojr.dev.br/encanador/): Encanador para vazamentos, flexíveis, boias, caixa acoplada, ralos, filtros e chuveiros em Cachoeirinha, Porto Alegre e região.
-- [Reparos e montagem](https://manutencao.paulojr.dev.br/reparos-e-montagem/): Fixação de espelhos, vedação de janelas, calhas e pequenos consertos em Cachoeirinha, Porto Alegre e região. Orçamento grátis.
+- [Reparos](https://manutencao.paulojr.dev.br/reparos/): Fixação de espelhos, vedação de janelas, calhas e pequenos consertos em Cachoeirinha, Porto Alegre e região. Orçamento grátis.
 - [Pintura](https://manutencao.paulojr.dev.br/pintura/): Pintura e impermeabilização contra umidade e mofo em Cachoeirinha, Porto Alegre e região metropolitana. Orçamento grátis pelo WhatsApp.
+- [Pequenas reformas](https://manutencao.paulojr.dev.br/pequenas-reformas/): Pequenas reformas em casas, apartamentos e comércios de Cachoeirinha, Porto Alegre e região: piso, pintura, elétrica e hidráulica com o mesmo profissional.
+- [Piso](https://manutencao.paulojr.dev.br/piso/): Colocação de piso e cerâmica em Cachoeirinha, Porto Alegre e região metropolitana. Casas, apartamentos e comércios. Orçamento grátis.
+- [Montagem de móveis](https://manutencao.paulojr.dev.br/montagem-de-moveis/): Montador de móveis em Cachoeirinha, Porto Alegre e região metropolitana. Montagem em casas e comércios. Orçamento grátis pelo WhatsApp.
 
-## Cidades
+## Cidades atendidas
 
-- [Cachoeirinha](https://manutencao.paulojr.dev.br/cachoeirinha/)
+Cachoeirinha, Porto Alegre, Canoas, Gravataí, Esteio, Sapucaia do Sul
+
 - [Porto Alegre](https://manutencao.paulojr.dev.br/porto-alegre/)
-- [Canoas](https://manutencao.paulojr.dev.br/canoas/)
-- [Gravataí](https://manutencao.paulojr.dev.br/gravatai/)
-- [Esteio](https://manutencao.paulojr.dev.br/esteio/)
-- [Sapucaia do Sul](https://manutencao.paulojr.dev.br/sapucaia-do-sul/)
