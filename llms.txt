@@ -18,6 +18,6 @@
 
 ## Cidades atendidas
 
-Cachoeirinha, Porto Alegre, Canoas, Gravataí, Esteio, Sapucaia do Sul
+Cachoeirinha, Alvorada, Canoas, Gravataí, Esteio, Porto Alegre, Sapucaia do Sul, Viamão, Nova Santa Rita, São Leopoldo, Eldorado do Sul, Guaíba, Novo Hamburgo, Portão, Campo Bom, Glorinha, Estância Velha, Capela de Santana, Sapiranga, Ivoti
 
 - [Porto Alegre](https://manutencao.paulojr.dev.br/porto-alegre/)
