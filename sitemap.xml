@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://manutencao.paulojr.dev.br/</loc>
-    <lastmod>2026-11-23</lastmod>
-  </url>
-  <!-- Quando criar as páginas de serviço, adicione um <url> para cada uma -->
+  <url><loc>https://manutencao.paulojr.dev.br/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://manutencao.paulojr.dev.br/eletricista/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://manutencao.paulojr.dev.br/encanador/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://manutencao.paulojr.dev.br/reparos-e-montagem/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://manutencao.paulojr.dev.br/pintura/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://manutencao.paulojr.dev.br/cachoeirinha/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://manutencao.paulojr.dev.br/porto-alegre/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://manutencao.paulojr.dev.br/canoas/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://manutencao.paulojr.dev.br/gravatai/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://manutencao.paulojr.dev.br/esteio/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://manutencao.paulojr.dev.br/sapucaia-do-sul/</loc><lastmod>2026-12-29</lastmod></url>
 </urlset>

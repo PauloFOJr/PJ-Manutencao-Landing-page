@@ -21,7 +21,7 @@ function montarLink(texto) {
 
 document.querySelectorAll("[data-whatsapp]").forEach(a => {
   const servico = a.dataset.servico;
-  const texto = servico
+  const texto = a.dataset.mensagem ? a.dataset.mensagem : servico
     ? CONFIG.mensagemServico.replace("{servico}", servico)
     : CONFIG.mensagem;
   a.href = montarLink(texto);
