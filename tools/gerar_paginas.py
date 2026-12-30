@@ -86,8 +86,8 @@ CIDADES = {
  "porto-alegre": ("Porto Alegre", "Manutenção e pequenas reformas em Porto Alegre para apartamentos, casas, comércios e condomínios. Boa parte das avaliações do Paulo Jr no Google é de clientes da capital.",
    [("Atende apartamento em condomínio?", "Sim. Vale conferir antes com o condomínio os horários permitidos para serviços e avisar na mensagem.")]),
 }
-# Municípios a até cerca de 40 km (em linha reta) de Cachoeirinha.
-ATENDIDAS = ["Cachoeirinha", "Alvorada", "Canoas", "Gravataí", "Esteio", "Porto Alegre", "Sapucaia do Sul", "Viamão", "Nova Santa Rita", "São Leopoldo", "Eldorado do Sul", "Guaíba", "Novo Hamburgo", "Portão", "Campo Bom", "Glorinha", "Estância Velha", "Capela de Santana", "Sapiranga", "Ivoti"]
+# Municípios a até cerca de 30 km (em linha reta) de Cachoeirinha.
+ATENDIDAS = ["Cachoeirinha", "Alvorada", "Canoas", "Gravataí", "Esteio", "Porto Alegre", "Sapucaia do Sul", "Viamão", "Nova Santa Rita", "São Leopoldo", "Eldorado do Sul", "Guaíba", "Novo Hamburgo"]
 
 COMUNS = [("Quanto custa?", "O serviço começa em R$ 100,00. O orçamento é grátis, e se o problema não for resolvido, você não paga nada."),
           ("Tem garantia?", "Sim, a mão de obra tem garantia.")]
